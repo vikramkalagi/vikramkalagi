@@ -1,4 +1,4 @@
-# Hi, I'm Vikram Kalagi 👋
+# Hi, I'm Vikram Kalagi
 
 ### Senior Full Stack Developer | React · TypeScript · Node.js · NestJS | AWS Certified Developer
 
